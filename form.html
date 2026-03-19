@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sample Form</title>
+        <link rel="stylesheet" href="css/style.css" />
+
+    </head>
+    <body>
+        <form action="https://formspree.io/f/xzdjoyqo" method="post">
+            <h1>Grocery Pick Up Form</h1>
+            <fieldset>
+                <legend>Personal Info</legend>
+
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first-name"
+                    required>
+
+                <label for="last-name">Last Name:</label>
+                <input type="text" name="last-name" id="last-name" required>
+
+                <label for="title">Title (Optional): </label>
+                <input type="text" id="title" name="title">
+
+                <label for="email">Email (Optional):</label>
+                <input type="text" id="email" name="email">
+            </fieldset>
+            <fieldset>
+                <legend>Available Time for Picking Up Grocery:</legend>
+                <input type="radio" id="morning" name="available-time"
+                    value="morning">
+                <label for="morning">Morning</label>
+
+                <input type="radio" id="afternoon" name="available-time"
+                    value="afternoon">
+                <label for="afternoon">Afternoon</label>
+
+                <input type="radio" id="evening" name="available-time"
+                    value="evening">
+                <label for="evening">Evening</label>
+
+                <input type="radio" id="weekend" name="available-time"
+                    value="weekend">
+                <label for="weekend">Weekend</label>
+            </fieldset>
+            <fieldset><legend>Consents</legend>
+                <input
+                    type="checkbox" id="mail-list" name="mail-list">
+                <label
+                    for="mail-list">Add me to the mail list
+                    (Optional)</label>
+                <br>
+                <input
+                    type="checkbox" id="terms" name="terms"
+                    required>
+                <label for="terms">I agree to terms of uses
+                </label>
+            </fieldset>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>
